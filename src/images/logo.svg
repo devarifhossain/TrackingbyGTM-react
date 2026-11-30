@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="160" height="52" viewBox="0 0 160 52" role="img" aria-label="Tracking by GTM">
+  <rect x="1" y="8" width="36" height="36" rx="10" fill="#6cc000"/>
+  <path d="M8 26h6l3.5-8 4.5 16 3.5-8H32" fill="none" stroke="#0f1706" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="44" y="24" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="15.5" font-weight="700" letter-spacing="0.4" fill="#ffffff">TRACKING</text>
+  <text x="45" y="38" font-family="'Segoe UI', Arial, Helvetica, sans-serif" font-size="8.5" font-weight="700" letter-spacing="2.3" fill="#9ccf5a">BY GTM</text>
+</svg>
